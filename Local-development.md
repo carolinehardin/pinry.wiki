@@ -29,3 +29,5 @@ When setting up for the first time you’ll need to run syncdb and migrations be
 ```
 bin/python manage.py syncdb --migrate
 ```
+
+[Documentation source](http://pinry.readthedocs.org/en/latest/running_on.html#ubuntu)
