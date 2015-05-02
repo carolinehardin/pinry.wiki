@@ -17,10 +17,10 @@ bin/pip install -r requirements.txt
 ```
 From here you have a full working install of Pinry! You can:
 
-Run some tests: ```bin/python manage.py test```
-Run a development server: ```bin/python manage.py runserver```
-Edit the settings files: pinry/settings
-Customize the theme: pinry/templates + pinry/static
+* Run some tests: ```bin/python manage.py test```
+* Run a development server: ```bin/python manage.py runserver```
+* Edit the settings files: pinry/settings
+* Customize the theme: pinry/templates + pinry/static
 
 
 ### Database Notes
